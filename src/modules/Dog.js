@@ -73,7 +73,8 @@ class Dog extends Character {
       }
     });
 
-    this.timeline.to(this.position, 2, {
+    this.timeline.to(this.position, {
+      duration: 2,
       x: options.endPoint.x,
       y: options.endPoint.y,
       ease: 'Linear.easeNone',
@@ -114,7 +115,8 @@ class Dog extends Character {
       point: options.startPoint
     });
 
-    this.timeline.add(TweenMax.to(this.position, 0.4, {
+    this.timeline.add(TweenMax.to(this.position, {
+      duration: 0.4,
       y: options.endPoint.y,
       yoyo: true,
       repeat: 1,
@@ -148,7 +150,8 @@ class Dog extends Character {
       options.onStart();
     });
 
-    this.timeline.add(TweenMax.to(this.position, 0.2, {
+    this.timeline.add(TweenMax.to(this.position, {
+      duration: 0.2,
       y: '-=100',
       ease: 'Strong.easeOut',
       delay: 0.4,

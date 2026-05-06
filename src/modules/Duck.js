@@ -120,7 +120,8 @@ class Duck extends Character {
     const direction = Utils.directionOfTravel(this.position, options.point);
     const tweenSeconds = (this.flightAnimationMs + _random(0, 300)) / 1000;
 
-    this.timeline.to(this.position, tweenSeconds, {
+    this.timeline.to(this.position, {
+      duration: tweenSeconds,
       x: options.point.x,
       y: options.point.y,
       ease: 'Linear.easeNone',
@@ -154,7 +155,8 @@ class Duck extends Character {
       sound.play('quak', _noop);
     });
 
-    this.timeline.to(this.position, DEATH_ANIMATION_SECONDS, {
+    this.timeline.to(this.position, {
+      duration: DEATH_ANIMATION_SECONDS,
       y: this.options.maxY,
       ease: 'Linear.easeNone',
       delay: 0.3,
