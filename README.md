@@ -14,7 +14,7 @@ https://github.com/MattSurabian/DuckHunt-JS
 you will have to clone this entire repo
 
 ```
-git clone https://github.com/nutta3/DuckHunt-JS-K8s.git
+git clone https://github.com/msftnutta/DuckHunt-JS.git
 ```
 
 ### 2. build an image by either using Docker or Podman ###
